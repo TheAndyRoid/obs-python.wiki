@@ -1,4 +1,4 @@
-Building on windows is more difficult that on Linux
+Building on windows is more difficult than on Linux
 To start with a recent build of obs-studio is best  
 The below build script is what I use in Jenkins,  
 It should be as simple as placing the below in a .bat, installing the required obs-studio dependencies and changing paths as required. See the obs-studio documentation for how to build it and required dependencies.  
