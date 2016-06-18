@@ -1,0 +1,1 @@
+Merge the created data and obs-plugins into the obs-studio directory with folders of the same name.
