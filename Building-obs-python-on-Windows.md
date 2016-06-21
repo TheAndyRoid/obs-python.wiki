@@ -7,10 +7,10 @@ This script also relies on the location of the previous script building obs-stud
 
 
 
-set Arch to be x86 or x64
-set BuildTarget to be Release or RelWithDebInfo
-set WORKSPACE to be a location of checked out obs-python
-Change paths to installation of python and to windows swig binary
+set Arch to be x86 or x64  
+set BuildTarget to be Release or RelWithDebInfo  
+set WORKSPACE to be a location of checked out obs-python  
+Change paths to installation of python and to windows swig binary  
 
 
     Setlocal EnableDelayedExpansion
